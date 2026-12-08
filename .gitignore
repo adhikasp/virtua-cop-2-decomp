@@ -1,0 +1,13 @@
+# Game data is never committed: the ROM set is yours, and the tree generated
+# from it is derived from it.
+roms/*
+!roms/README.md
+build/
+
+# Python
+__pycache__/
+*.pyc
+
+# The reference oracle binary (built on demand)
+tools/oracle/i960_oracle
+/tmp/
